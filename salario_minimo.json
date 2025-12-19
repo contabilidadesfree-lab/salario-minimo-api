@@ -4,7 +4,7 @@
     "moeda": "BRL",
     "atualizado_em": "2025-01-01",
     "fonte": "Decretos Presidenciais",
-    "observacao": "Valores de 2018 a 2025 são oficiais. Valores de 2026 a 2028 são projeções e não possuem base legal definitiva."
+    "observacao": "Valores de 2018 a 2025 são oficiais. Valores de 2026 a 2033 são projeções e não possuem base legal definitiva."
   },
   "dados": {
     "2018": { "valor": 954.00, "tipo": "oficial" },
@@ -17,6 +17,11 @@
     "2025": { "valor": 1502.00, "tipo": "oficial" },
     "2026": { "valor": 1621.00, "tipo": "projecao" },
     "2027": { "valor": 1745.00, "tipo": "projecao" },
-    "2028": { "valor": 1878.00, "tipo": "projecao" }
+    "2028": { "valor": 1878.00, "tipo": "projecao" },
+    "2029": { "valor": 2020.00, "tipo": "projecao" },
+    "2030": { "valor": 2175.00, "tipo": "projecao" },
+    "2031": { "valor": 2340.00, "tipo": "projecao" },
+    "2032": { "valor": 2520.00, "tipo": "projecao" },
+    "2033": { "valor": 2715.00, "tipo": "projecao" }
   }
 }
