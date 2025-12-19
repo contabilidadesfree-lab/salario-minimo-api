@@ -3,15 +3,18 @@
     "pais": "Brasil",
     "moeda": "BRL",
     "atualizado_em": "2025-01-01",
-    "fonte": "Decretos Presidenciais"
+    "fonte": "Decretos Presidenciais",
+    "observacao": "Valores a partir de 2026 são projeções e não possuem base legal definitiva."
   },
   "dados": {
-    "2020": 1045.00,
-    "2021": 1100.00,
-    "2022": 1212.00,
-    "2023": 1320.00,
-    "2024": 1412.00,
-    "2025": 1502.00,
-    "2026": 1621.00
+    "2020": { "valor": 1045.00, "tipo": "oficial" },
+    "2021": { "valor": 1100.00, "tipo": "oficial" },
+    "2022": { "valor": 1212.00, "tipo": "oficial" },
+    "2023": { "valor": 1320.00, "tipo": "oficial" },
+    "2024": { "valor": 1412.00, "tipo": "oficial" },
+    "2025": { "valor": 1502.00, "tipo": "oficial" },
+    "2026": { "valor": 1621.00, "tipo": "projecao" },
+    "2027": { "valor": 1745.00, "tipo": "projecao" },
+    "2028": { "valor": 1878.00, "tipo": "projecao" }
   }
 }
