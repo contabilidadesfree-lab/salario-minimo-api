@@ -4,9 +4,11 @@
     "moeda": "BRL",
     "atualizado_em": "2025-01-01",
     "fonte": "Decretos Presidenciais",
-    "observacao": "Valores a partir de 2026 são projeções e não possuem base legal definitiva."
+    "observacao": "Valores de 2018 a 2025 são oficiais. Valores de 2026 a 2028 são projeções e não possuem base legal definitiva."
   },
   "dados": {
+    "2018": { "valor": 954.00, "tipo": "oficial" },
+    "2019": { "valor": 998.00, "tipo": "oficial" },
     "2020": { "valor": 1045.00, "tipo": "oficial" },
     "2021": { "valor": 1100.00, "tipo": "oficial" },
     "2022": { "valor": 1212.00, "tipo": "oficial" },
